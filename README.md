@@ -471,3 +471,16 @@ Developed as an independent educational and data analytics project.
 
 
 
+## Dashboard Screenshots
+
+### 1. Mars Weather Explorer Dashboard
+
+![Dashboard Overview](dashboard.png)
+
+### 2. Martian Weather Analysis
+
+![Weather Analysis](weather_analysis.png)
+
+### 3. Temperature Anomaly Detection
+
+![Anomaly Detection](anomaly_detection.png)
