@@ -470,17 +470,16 @@ NASA and the Curiosity Rover mission for providing publicly accessible Martian w
 Developed as an independent educational and data analytics project.
 
 
-
 ## Dashboard Screenshots
 
 ### 1. Mars Weather Explorer Dashboard
 
-![Dashboard Overview](dashboard.png)
+![Dashboard Overview](dashboard.png.png)
 
 ### 2. Martian Weather Analysis
 
-![Weather Analysis](weather_analysis.png)
+![Weather Analysis](weather_analysis.png.png)
 
 ### 3. Temperature Anomaly Detection
 
-![Anomaly Detection](anomaly_detection.png)
+![Anomaly Detection](anomaly_detection.png.png)
