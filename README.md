@@ -1,17 +1,12 @@
-
-
-\# Mars Weather Explorer
-
-
+# Mars Weather Explorer
 
 An interactive planetary weather analytics dashboard built using real NASA Curiosity Rover weather data.
 
+## 🚀 Live Dashboard
 
+[Explore Mars Weather Explorer](https://shruti-k-a.github.io/MarsWeatherExplorer/)
 
-\## Project Overview
-
-
-
+## Project Overview
 Mars Weather Explorer is a data analytics project designed to investigate Martian weather conditions, seasonal temperature patterns, atmospheric pressure variations and unusual temperature measurements.
 
 
